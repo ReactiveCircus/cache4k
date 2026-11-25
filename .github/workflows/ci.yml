@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-java@v6
         with:
           distribution: 'zulu'
-          java-version: '26'
+          java-version: '27'
           cache-jdk: true
       - uses: gradle/actions/setup-gradle@v6
         with:
@@ -44,7 +44,7 @@ jobs:
       - uses: actions/setup-java@v6
         with:
           distribution: 'zulu'
-          java-version: '26'
+          java-version: '27'
           cache-jdk: true
       - uses: gradle/actions/setup-gradle@v6
         with:
@@ -67,7 +67,7 @@ jobs:
       - uses: actions/setup-java@v6
         with:
           distribution: 'zulu'
-          java-version: '26'
+          java-version: '27'
           cache-jdk: true
       - uses: gradle/actions/setup-gradle@v6
         with:
