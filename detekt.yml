@@ -17,6 +17,8 @@ ktlint:
     active: false
   MultilineExpressionWrapping:
     active: false
+  NoUnusedImports:
+    active: true
   TrailingCommaOnCallSite:
     active: false
   TrailingCommaOnDeclarationSite:
@@ -24,8 +26,6 @@ ktlint:
 
 style:
   MaxLineLength:
-    active: false
-  UseCheckOrError:
     active: false
   MagicNumber:
     excludes: ["**/*Test/**", "**/*Lincheck/**"]
