@@ -1,7 +1,9 @@
 package io.github.reactivecircus.cache4k
 
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.advanceTimeBy
 import kotlinx.coroutines.test.runTest
@@ -167,6 +169,10 @@ class KeyedSynchronizerTest {
                     action1Started = true
                     delay(actionTime)
                     throw IllegalStateException()
+                }
+            }.onFailure {
+                if (it is CancellationException) {
+                    ensureActive()
                 }
             }
 
